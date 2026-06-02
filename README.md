@@ -1,141 +1,82 @@
-# Portfólio Premium
+# Olá! Eu sou o Gabriel Gois 👋
 
-Um portfólio moderno e de alta performance com design Bento Grid, construído com as melhores tecnologias web.
+![Views](https://komarev.com/ghpvc/?username=GabrielGoisdev&color=00e5ff&style=flat-square&label=Visualiza%C3%A7%C3%B5es)
+[![Followers](https://img.shields.io/github/followers/GabrielGoisdev?label=Seguidores&style=social)](https://github.com/GabrielGoisdev)
 
-## 🚀 Stack Técnica
+## Sobre mim
 
-- **Next.js 15** - Framework React com App Router
-- **TypeScript** - Tipagem estática para maior segurança
-- **Tailwind CSS** - Estilização utilitária e responsiva
-- **Framer Motion** - Animações suaves e performáticas
-- **Lucide React** - Ícones modernos e consistentes
+Seja muitíssimo bem-vindo(a) ao meu perfil do GitHub! 
 
-## ✨ Características
-
-- **Design Premium**: Layout Bento Grid com glassmorphism
-- **Dark Mode Profundo**: Tema escuro elegante (#050505)
-- **100% Responsivo**: Mobile-first design
-- **Animações Suaves**: Fade-in e hover effects
-- **Performance Otimizada**: Next.js 15 com otimizações automáticas
-- **Tipagem Completa**: TypeScript em todos os componentes
-
-## 🎨 Seções
-
-- **Hero**: Apresentação principal com call-to-action
-- **Projetos**: Grid destacando 3 projetos principais
-- **Skills**: Tecnologias organizadas por categoria
-- **Experiência**: Linha do tempo de trabalho e formação
-- **Contato**: Links sociais e botão para copiar email
-
-## 🛠️ Instalação
-
-```bash
-# Instalar dependências
-npm install
-
-# Rodar em desenvolvimento
-npm run dev
-
-# Build para produção
-npm run build
-
-# Iniciar servidor de produção
-npm start
-```
-
-## 📁 Estrutura do Projeto
-
-```
-portifolio/
-├── app/
-│   ├── layout.tsx          # Layout principal
-│   ├── page.tsx            # Página home
-│   └── globals.css         # Estilos globais
-├── components/
-│   ├── ui/
-│   │   ├── card.tsx        # Componente Card
-│   │   └── button.tsx      # Componente Button
-│   ├── sections/
-│   │   ├── hero.tsx        # Seção Hero
-│   │   ├── projects.tsx    # Seção Projetos
-│   │   ├── skills.tsx      # Seção Skills
-│   │   ├── experience.tsx  # Seção Experiência
-│   │   └── contact.tsx     # Seção Contato
-│   └── animations/
-│       └── fade-in.tsx     # Animação FadeIn
-├── lib/
-│   └── utils.ts            # Utilitários (cn)
-└── public/                 # Arquivos estáticos
-```
-
-## 🎯 Customização
-
-### Alterar Informações Pessoais
-
-1. **Hero Section** (`components/sections/hero.tsx`):
-   - Edite título e descrição
-
-2. **Projetos** (`components/sections/projects.tsx`):
-   - Modifique o array `projects` com seus projetos
-
-3. **Skills** (`components/sections/skills.tsx`):
-   - Atualize o objeto `skills` com suas tecnologias
-
-4. **Experiência** (`components/sections/experience.tsx`):
-   - Edite o array `experiences` com seu histórico
-
-5. **Contato** (`components/sections/contact.tsx`):
-   - Altere `email` e os links em `socialLinks`
-
-### Personalizar Cores
-
-Edite `tailwind.config.ts`:
-
-```typescript
-colors: {
-  background: "#050505",  // Cor de fundo
-  card: {
-    DEFAULT: "rgba(255, 255, 255, 0.03)",  // Card padrão
-    hover: "rgba(255, 255, 255, 0.06)",    // Card hover
-  },
-  border: "rgba(255, 255, 255, 0.1)",      // Bordas
-}
-```
-
-## 📱 Responsividade
-
-O projeto é mobile-first e totalmente responsivo:
-
-- **Mobile**: Layout em coluna única
-- **Tablet (md)**: Grid de 2 colunas
-- **Desktop (lg)**: Grid de 3 colunas
-
-## 🚀 Deploy
-
-### Vercel (Recomendado)
-
-```bash
-# Instalar Vercel CLI
-npm i -g vercel
-
-# Deploy
-vercel
-```
-
-### Outras Plataformas
-
-- **Netlify**: Conecte seu repositório Git
-- **AWS Amplify**: Configure build settings
-- **Railway**: Deploy direto do Git
-
-## 📄 Licença
-
-MIT License - Sinta-se livre para usar este projeto.
-
-## 🤝 Contribuindo
-
-Contribuições são bem-vindas! Sinta-se à vontade para abrir issues e pull requests.
+* 🔭 **Em busca de oportunidades**: Desenvolvedor Full-Stack Júnior pronto para integrar times de alta performance.
+* 🎓 **Formação**: Concluindo o curso de **Análise e Desenvolvimento de Sistemas** pela **UNIT (Universidade Tiradentes)** neste mês (Junho/2026).
+* 🚀 **Projetos Reais**: Experiência prática entregando produtos como freelancer, incluindo:
+  * **Clube de Tiro CTRP** (Landing page institucional focada em conversão e SEO local)
+  * **M16 Armas de Fogo** (Catálogo comercial complexo com painel administrativo, upload/conversão de imagens e controle de acesso)
+  * **DocVerify AI** (Aplicação forense de validação documental universitária integrando IA e OCR)
+* 💡 **Filosofia**: Sempre focado em construir interfaces fluidas, APIs robustas, banco de dados otimizados e boas práticas de código limpo.
 
 ---
 
-Desenvolvido com ❤️ usando Next.js 15
+## Skills
+
+### Front-End & Styling
+<div align="left">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+</div>
+
+### Back-End & Banco de Dados
+<div align="left">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma ORM" />
+  <img src="https://img.shields.io/badge/NextAuth.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=orange" alt="NextAuth" />
+</div>
+
+### DevOps & Ferramentas
+<div align="left">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS" />
+</div>
+
+### IDE's & Design
+<div align="left">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
+  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" alt="PyCharm" />
+</div>
+
+---
+
+## Redes Sociais
+
+<div align="left">
+  <a href="https://linkedin.com/in/GabrielGoisdev" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/gabrielgois.dev" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="mailto:gabrielgois20022006@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</div>
+
+---
+
+## Estatísticas
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=GabrielGoisdev&show_icons=true&theme=dark&hide_border=true&bg_color=050507&title_color=00e5ff&text_color=ffffff&icon_color=a855f7" height="150" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GabrielGoisdev&layout=compact&theme=dark&hide_border=true&bg_color=050507&title_color=00e5ff&text_color=ffffff" height="150" alt="Top Languages" />
+</div>

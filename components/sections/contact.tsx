@@ -1,19 +1,20 @@
 "use client";
 
 import { SpotlightCard } from "@/components/ui/spotlight-card";
-import { Mail, Github, Linkedin, Twitter, Copy, Check } from "lucide-react";
+import { Mail, Github, Linkedin, Instagram, Twitter, Copy, Check } from "lucide-react";
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const socialLinks = [
-  { name: "GitHub", icon: Github, url: "https://github.com/SEU_USUARIO" },
+  { name: "GitHub", icon: Github, url: "https://github.com/GabrielGoisdev" },
   { name: "LinkedIn", icon: Linkedin, url: "https://linkedin.com/in/SEU_USUARIO" },
+  { name: "Instagram", icon: Instagram, url: "https://instagram.com/gabrielgoisdg"  },
   { name: "Twitter", icon: Twitter, url: "https://x.com/SEU_USUARIO" },
 ];
 
 export function Contact() {
   const [copied, setCopied] = useState(false);
-  const email = "seuemail@exemplo.com";
+  const email = "gabrielgois20022006@gmail.com";
 
   const handleCopyEmail = async () => {
     await navigator.clipboard.writeText(email);
@@ -22,9 +23,9 @@ export function Contact() {
   };
 
   return (
-    <SpotlightCard className="h-full">
+    <SpotlightCard id="contact" className="h-full">
       <h2 className="text-2xl font-bold mb-6">Contato</h2>
-      
+
       <div className="space-y-4">
         <button
           onClick={handleCopyEmail}
@@ -56,7 +57,7 @@ export function Contact() {
             )}
           </AnimatePresence>
         </button>
-        
+
         <div className="pt-4 border-t border-white/[0.06]">
           <p className="text-xs font-semibold uppercase tracking-wider text-white/40 mb-4">Redes Sociais</p>
           <div className="flex gap-3">

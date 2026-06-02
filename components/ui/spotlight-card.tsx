@@ -2,9 +2,9 @@
 
 import { cn } from "@/lib/utils";
 import { useRef, useState, ReactNode, useCallback } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion, useMotionValue, useSpring, HTMLMotionProps } from "framer-motion";
 
-interface SpotlightCardProps {
+interface SpotlightCardProps extends HTMLMotionProps<"div"> {
   children: ReactNode;
   className?: string;
   hover?: boolean;
@@ -16,6 +16,7 @@ export function SpotlightCard({
   className,
   hover = true,
   highlightBorder,
+  ...props
 }: SpotlightCardProps) {
   const cardRef = useRef<HTMLDivElement>(null);
   const [spotlightPos, setSpotlightPos] = useState({ x: 0, y: 0 });
@@ -71,6 +72,7 @@ export function SpotlightCard({
         hover && "hover:border-white/[0.15] transition-colors duration-300",
         className
       )}
+      {...props}
     >
       {isHovered && (
         <div
