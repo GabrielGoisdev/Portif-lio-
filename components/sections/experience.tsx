@@ -45,7 +45,7 @@ const experiences: ExperienceItem[] = [
     company: "UNIT — Universidade Tiradentes",
     period: "2026",
     description: "Desenvolvimento do DocVerify AI, sistema universitário de verificação forense de documentos com Inteligência Artificial e OCR para análise de autenticidade.",
-    tags: ["Python", "Next.js", "IA & OCR"],
+    tags: ["Python", "SQLite", "IA & OCR"],
   },
 ];
 

@@ -14,10 +14,22 @@ const socialLinks = [
 
 export function Contact() {
   const [copied, setCopied] = useState(false);
-  const email = "gabrielgois20022006@gmail.com";
+  const email = "gabrielgoisdev@gmail.com";
 
   const handleCopyEmail = async () => {
-    await navigator.clipboard.writeText(email);
+    try {
+      await navigator.clipboard.writeText(email);
+    } catch {
+      // Fallback for iframes or HTTP contexts where Clipboard API is blocked
+      const textarea = document.createElement("textarea");
+      textarea.value = email;
+      textarea.style.cssText = "position:fixed;left:-9999px;top:-9999px;opacity:0";
+      document.body.appendChild(textarea);
+      textarea.focus();
+      textarea.select();
+      document.execCommand("copy");
+      document.body.removeChild(textarea);
+    }
     setCopied(true);
     setTimeout(() => setCopied(false), 2000);
   };
